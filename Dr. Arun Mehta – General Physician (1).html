@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dr. Arun Mehta – General Physician, 30 years of practice</title>
+<meta name="claude:search" content="Personal website for Dr. Arun Mehta, a general physician with thirty years of experience. It has a career timeline, the services offered, patient reviews, clinic hours and an appointment request form. Deep pine green and warm amber on a clean light layout, like a trusted family clinic.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBFCFA;--sage:#E3ECE5;--pine:#12372F;--ink:#16241f;--mute:#53645d;--amb:#C8832B;--card:#fff;--line:#cfdbd2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1b17;--sage:#16292300;--pine:#e6f1ea;--ink:#e8f0eb;--mute:#9bb0a6;--card:#15271f;--line:#27403a;--amb:#e0a04f}}
+:root[data-theme="dark"]{--bg:#0e1b17;--sage:#162923;--pine:#e6f1ea;--ink:#e8f0eb;--mute:#9bb0a6;--card:#15271f;--line:#27403a;--amb:#e0a04f}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;color:var(--pine);margin:0;line-height:1.1}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amb);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 6vw;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.brand{font:700 20px "Source Serif 4",serif;color:var(--pine);text-decoration:none}
+nav{display:flex;gap:26px;align-items:center;font-weight:500}
+nav a{text-decoration:none}
+.btn{display:inline-block;background:var(--pine);color:var(--bg);border:0;border-radius:10px;padding:14px 26px;font:700 17px Figtree;text-decoration:none;cursor:pointer}
+.btn.amb{background:var(--amb);color:#1b1305}
+.btn:hover{filter:brightness(1.1)}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:5vw;align-items:center;padding:9vh 6vw 7vh}
+.hero h1{font-size:clamp(38px,5.6vw,76px);font-weight:700;letter-spacing:-.02em}
+.hero p{max-width:50ch;color:var(--mute);font-size:19px;margin:22px 0 32px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:200px 200px 24px 24px;background:var(--pine);display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.portrait svg{width:86%}
+.badge{position:absolute;left:-14px;bottom:28px;background:var(--amb);color:#1b1305;border-radius:14px;padding:12px 18px;font-weight:700;line-height:1.25;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.badge b{font:700 34px "Source Serif 4",serif;display:block}
+section{padding:8vh 6vw}
+h2{font-size:clamp(28px,3.6vw,46px);font-weight:700;max-width:20ch}
+.lead{color:var(--mute);max-width:58ch;margin:12px 0 0}
+.tl-wrap{background:var(--sage)}
+.tl{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+.tl::before{content:"";position:absolute;top:11px;left:0;right:0;height:3px;background:var(--pine);opacity:.25}
+.tl li{position:relative;padding:34px 18px 0 0}
+.tl li::before{content:"";position:absolute;top:0;left:0;width:24px;height:24px;border-radius:50%;background:var(--amb);border:5px solid var(--sage)}
+.tl .y{font:700 26px "Source Serif 4",serif;color:var(--pine)}
+.tl p{margin:4px 0 0;color:var(--mute);font-size:16px;line-height:1.5}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:40px}
+.svc div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.svc h3{font-size:22px;margin-bottom:8px}
+.svc p{margin:0;color:var(--mute);font-size:16px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:start}
+.quote{border-left:4px solid var(--amb);padding:4px 0 4px 22px;margin:0 0 30px}
+.quote p{font:500 22px/1.4 "Source Serif 4",serif;color:var(--pine);margin:0 0 6px}
+.quote cite{color:var(--mute);font-style:normal;font-size:15px}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px;display:grid;gap:16px}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:400 17px Figtree;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+.ok{display:none;background:var(--sage);border-radius:12px;padding:16px;font-weight:500}
+.ok.on{display:block}
+.info{display:grid;gap:6px;margin-top:26px;color:var(--mute)}
+.info b{color:var(--pine)}
+footer{background:var(--pine);color:var(--bg);padding:5vh 6vw calc(5vh + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:15px}
+@media(max-width:860px){.hero,.split{grid-template-columns:1fr}.portrait{max-width:340px}.tl{grid-template-columns:1fr;gap:26px}.tl::before{top:0;bottom:0;left:11px;right:auto;width:3px;height:auto}.tl li{padding:0 0 0 44px}nav a:not(.btn){display:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">Dr. Arun Mehta</a>
+  <nav><a href="#journey">Journey</a><a href="#care">Care</a><a href="#reviews">Reviews</a><a class="btn" href="#book">Book a visit</a></nav>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div>
+    <h1>Thirty years of listening before prescribing.</h1>
+    <p>I’m a general physician. I’ve treated three generations of the same families, and I still start every visit by asking what worries you most.</p>
+    <div class="cta"><a class="btn amb" href="#book">Request an appointment</a><a href="#journey" style="font-weight:700">See my journey</a></div>
+  </div>
+  <div class="portrait" role="img" aria-label="Portrait placeholder of Dr. Arun Mehta">
+    <svg viewBox="0 0 200 220" aria-hidden="true"><circle cx="100" cy="78" r="42" fill="#E8C9A8"/><path d="M58 70Q60 28 100 30 140 28 142 70 130 46 100 46 70 46 58 70Z" fill="#cfcfd4"/><path d="M20 220Q24 140 100 130 176 140 180 220Z" fill="#f4f7f5"/><path d="M84 132 100 170 116 132" fill="#12372F"/><path d="M70 150Q70 190 100 190" fill="none" stroke="#C8832B" stroke-width="5" stroke-linecap="round"/><circle cx="100" cy="192" r="7" fill="#C8832B"/></svg>
+    <div class="badge"><b>30 yrs</b>in practice</div>
+  </div>
+</div>
+
+<section class="tl-wrap" id="journey">
+  <h2>Three decades, one clinic at heart</h2>
+  <p class="lead">A short look at how the practice grew.</p>
+  <ol class="tl">
+    <li><div class="y">1996</div><p>Graduated in medicine and began hospital training.</p></li>
+    <li><div class="y">2001</div><p>Completed a postgraduate degree in internal medicine.</p></li>
+    <li><div class="y">2008</div><p>Became a senior consultant, leading a team of 12 doctors.</p></li>
+    <li><div class="y">2016</div><p>Opened an independent family clinic.</p></li>
+    <li><div class="y">2026</div><p>Thirty years of practice and more than 40,000 consultations.</p></li>
+  </ol>
+</section>
+
+<section id="care">
+  <h2>What I treat</h2>
+  <p class="lead">Everyday illness and long-term conditions, with clear explanations at every step.</p>
+  <div class="svc">
+    <div><h3>Family medicine</h3><p>Fevers, infections, aches and the health questions that come up through the year.</p></div>
+    <div><h3>Diabetes and blood pressure</h3><p>Steady, practical plans that fit your routine, reviewed regularly.</p></div>
+    <div><h3>Heart and lifestyle checks</h3><p>Full health check-ups, with results explained in plain language.</p></div>
+    <div><h3>Elder care</h3><p>Medication reviews and home-care guidance for older family members.</p></div>
+  </div>
+</section>
+
+<section id="reviews" style="background:var(--sage)">
+  <div class="split">
+    <div>
+      <h2>What patients say</h2>
+      <p class="lead">Placeholder reviews. Replace them with real ones from your patients.</p>
+    </div>
+    <div>
+      <blockquote class="quote"><p>He explained my father’s diagnosis so calmly that the whole family finally understood it.</p><cite>Meera S., daughter of a patient</cite></blockquote>
+      <blockquote class="quote"><p>Twenty years with the same doctor. He remembers my history without opening the file.</p><cite>Ravi K., patient since 2005</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="split">
+    <div>
+      <h2>Request an appointment</h2>
+      <p class="lead">Tell us when suits you. The clinic will call to confirm your slot.</p>
+      <div class="info"><span><b>Clinic hours</b> · Mon–Sat, 9:00 am to 1:00 pm and 5:00 pm to 8:00 pm</span><span><b>Phone</b> · +00 00000 00000</span><span><b>Address</b> · Your clinic address here</span></div>
+    </div>
+    <form id="f">
+      <label>Full name<input required autocomplete="name"></label>
+      <label>Phone number<input type="tel" required autocomplete="tel"></label>
+      <label>Preferred date<input type="date" required></label>
+      <label>Reason for visit<select><option>General check-up</option><option>Fever or infection</option><option>Diabetes or blood pressure</option><option>Elder care</option><option>Something else</option></select></label>
+      <label>Anything we should know<textarea rows="3"></textarea></label>
+      <button class="btn" type="submit">Request appointment</button>
+      <div class="ok" id="ok" role="status">Request received. The clinic will call you to confirm your slot.</div>
+    </form>
+  </div>
+</section>
+</main>
+<footer><span>© 2026 Dr. Arun Mehta, General Physician</span><span>For emergencies, call your local emergency number.</span></footer>
+<script>
+const f=document.getElementById("f");
+f.addEventListener("submit",e=>{e.preventDefault();document.getElementById("ok").classList.add("on");f.querySelector("button").disabled=true});
+</script>
+</body>
+</html>
